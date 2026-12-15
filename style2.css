@@ -1,0 +1,22 @@
+h1{
+    color: orange;
+}
+button{
+    color: white;
+    background-color: rgb(255, 115, 0);
+   ;
+}
+hr{
+        border: 2px solid rgb(255, 115, 0);
+        border-radius: 10px;
+        width: 75px;
+}
+body{
+      margin-botton: 15px auto; 
+}
+h2 {
+text-align: center;
+}
+
+p{ text-align: center;}
+button
