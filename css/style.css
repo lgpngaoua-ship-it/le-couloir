@@ -1,0 +1,35 @@
+:root{
+    --couleur-principale: #0b1c8c;
+    --couleur-accent:#0e86c4;
+    --couleur-text:#371f36;
+    --couleur-font:#5ee02aab;
+    --pollice: "Poppins", Arial, sans-serif;
+}
+body{
+    
+    font-family: var(--pollice);
+    color:var(--couleur-text);
+    background-color:var(--couleur-font);
+    line-height:1.6;
+}
+
+h1,h2,h3{
+    color:var(--couleur-principale);
+    font-size: 2rem;
+}
+h2{
+    color:var(--couleur-principale);
+    font-size:1.5rem;
+}
+a{
+    color:var(--couleur-accent);
+}
+a:hover{
+    color:green;
+}
+.prix{
+    font-weight:600;
+    color: var(--couleur-principale);
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
